@@ -4,7 +4,7 @@
 <concept id="conref-tc-attribute" xml:lang="en-us">
                 <title>Reuse: Technical content attributes</title>
                 <shortdesc>This file contains attribute information used by multiple files in the
-                DITA Technical Communications specification.</shortdesc>
+                DITA Technical Content specification.</shortdesc>
                 <conbody>
                         <section>
                                 <title>Book map related attribute sections</title>
